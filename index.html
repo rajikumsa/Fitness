@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FitLife - Your Fitness Journey Starts Here</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css">
+    <style>
+        :root {
+            --primary-color: #4CAF50;
+            --secondary-color: #45a049;
+        }
+        
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            min-height: 100vh;
+        }
+
+        .hero-section {
+            padding: 100px 0;
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 20px;
+            box-shadow: 0 8px 32px rgba(31, 38, 135, 0.15);
+            margin: 20px;
+        }
+
+        .feature-card {
+            background: white;
+            border-radius: 15px;
+            padding: 25px;
+            margin: 15px 0;
+            transition: transform 0.3s ease;
+            box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .feature-card:hover {
+            transform: translateY(-5px);
+        }
+
+        .cta-button {
+            background-color: var(--primary-color);
+            color: white;
+            padding: 12px 30px;
+            border-radius: 25px;
+            border: none;
+            font-size: 1.1rem;
+            transition: all 0.3s ease;
+        }
+
+        .cta-button:hover {
+            background-color: var(--secondary-color);
+            transform: scale(1.05);
+        }
+
+        .feature-icon {
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            margin-bottom: 15px;
+        }
+
+        .testimonial {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            margin: 20px 0;
+        }
+
+        .nav-link {
+            color: #333;
+            font-weight: 500;
+            margin: 0 10px;
+            transition: color 0.3s ease;
+        }
+
+        .nav-link:hover {
+            color: var(--primary-color);
+        }
+    </style>
+</head>
+<body>
+    <nav class="navbar navbar-expand-lg navbar-light bg-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">FitLife</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="#features">Features</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#testimonials">Testimonials</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="#contact">Contact</a>
+                    </li>
+                    <li class="nav-item">
+                        <button class="cta-button ms-3" id="getStartedBtn">Get Started</button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container mt-5">
+        <section class="hero-section text-center animate__animated animate__fadeIn">
+            <h1 class="display-4 mb-4">Transform Your Life with FitLife</h1>
+            <p class="lead mb-4">Your personal fitness journey starts here. Get personalized workouts, nutrition plans, and expert guidance.</p>
+            <button class="cta-button" id="heroCtaBtn">Start Your Journey</button>
+        </section>
+
+        <section id="features" class="py-5">
+            <h2 class="text-center mb-5">Why Choose FitLife?</h2>
+            <div class="row">
+                <div class="col-md-4">
+                    <div class="feature-card text-center animate__animated animate__fadeInUp">
+                        <div class="feature-icon">🏋️‍♂️</div>
+                        <h3>Personalized Workouts</h3>
+                        <p>Get custom workout plans tailored to your goals and fitness level.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature-card text-center animate__animated animate__fadeInUp" style="animation-delay: 0.2s">
+                        <div class="feature-icon">🥗</div>
+                        <h3>Nutrition Guidance</h3>
+                        <p>Access personalized meal plans and nutrition tracking tools.</p>
+                    </div>
+                </div>
+                <div class="col-md-4">
+                    <div class="feature-card text-center animate__animated animate__fadeInUp" style="animation-delay: 0.4s">
+                        <div class="feature-icon">👥</div>
+                        <h3>Community Support</h3>
+                        <p>Join a community of fitness enthusiasts and share your journey.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="testimonials" class="py-5">
+            <h2 class="text-center mb-5">Success Stories</h2>
+            <div class="row">
+                <div class="col-md-6">
+                    <div class="testimonial">
+                        <p class="lead">"FitLife helped me achieve my fitness goals in just 3 months!"</p>
+                        <footer class="blockquote-footer">Sarah Johnson</footer>
+                    </div>
+                </div>
+                <div class="col-md-6">
+                    <div class="testimonial">
+                        <p class="lead">"The personalized workout plans are amazing. Highly recommended!"</p>
+                        <footer class="blockquote-footer">Mike Thompson</footer>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="py-5 text-center">
+            <h2 class="mb-4">Ready to Start?</h2>
+            <p class="lead mb-4">Join thousands of others on their fitness journey</p>
+            <button class="cta-button" id="contactCtaBtn">Join Now</button>
+        </section>
+    </div>
+
+    <footer class="bg-light py-4 mt-5">
+        <div class="container text-center">
+            <p>&copy; 2025 FitLife. All rights reserved.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

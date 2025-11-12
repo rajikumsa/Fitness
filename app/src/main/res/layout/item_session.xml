@@ -1,0 +1,82 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="8dp"
+    app:cardCornerRadius="8dp"
+    app:cardElevation="2dp">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="12dp">
+
+        <GridLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:columnCount="2"
+            android:rowCount="4">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Status:"
+                android:textStyle="bold"
+                android:layout_marginEnd="8dp"
+                android:layout_marginBottom="4dp"/>
+
+            <TextView
+                android:id="@+id/session_status"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                tools:text="Completed"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Started:"
+            android:textStyle="bold"
+                android:layout_marginEnd="8dp"
+                android:layout_marginBottom="4dp"/>
+
+        <TextView
+                android:id="@+id/session_start_time"
+                android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+                tools:text="10:30 AM"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+                android:text="Duration:"
+                android:textStyle="bold"
+                android:layout_marginEnd="8dp"
+                android:layout_marginBottom="4dp"/>
+
+            <TextView
+                android:id="@+id/session_duration"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                tools:text="45 minutes"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Device:"
+                android:textStyle="bold"
+                android:layout_marginEnd="8dp"/>
+
+            <TextView
+                android:id="@+id/session_device"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                tools:text="Android Phone"/>
+
+        </GridLayout>
+
+        </LinearLayout>
+
+</androidx.cardview.widget.CardView> 

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Red Stripe (Top) -->
+    <path
+        android:fillColor="#FF0000"
+        android:pathData="M0,0h24v8h-24z"/>
+
+    <!-- White Stripe (Middle) -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M0,8h24v8h-24z"/>
+
+    <!-- Black Stripe (Bottom) -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M0,16h24v8h-24z"/>
+
+    <!-- Odaa Tree Symbol (Centered on White Stripe) -->
+    <path
+        android:fillColor="#000000"
+        android:pathData="M12,10 Q12,8 14,8 Q16,10 14,12 Q12,14 10,12 Q8,10 10,8 Q12,8 12,10z
+                         M12,12 L12,16
+                         M10,14 L14,14"/>
+</vector>

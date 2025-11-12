@@ -1,0 +1,341 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Fitness</string>
+    
+    <!-- Welcome Screen -->
+    <string name="welcome_title">ወደ ኢትዮ ፊትነስ እንኳን በደህና መጡ</string>
+    <string name="welcome_desc">የግል የአካል ብቃት እንቅስቃሴዎችና ከባለሙያዎች የሚሰጥ ምክር ጋር የአካል ብቃት ጉዞዎን ይጀምሩ</string>
+    <string name="nutrition_title">የምግብ አመጋገብዎን ይከታተሉ</string>
+    <string name="nutrition_desc">ምግቦችዎን ይመዝግቡ እና በቀላሉ ለመጠቀም በሚያስችል የምግብ መከታተያ ካሎሪዎችን ይከታተሉ</string>
+    <string name="progress_title">በእድገት ይሻሻሉ</string>
+    <string name="progress_desc">የአካል ብቃት ውጤቶችዎን ይከታተሉ እና በጊዜ ሂደት መሻሻልዎን ይመልከቱ</string>
+    <string name="btn_next">ቀጣይ</string>
+    <string name="btn_get_started">ጀምር</string>
+    <string name="next">ቀጣይ</string>
+    <string name="welcome_image_description">የእንኳን ደህና መጣችሁ ገጽ ምስል</string>
+    
+    <!-- Login and Registration -->
+    <string name="login_title">ይግቡ</string>
+    <string name="login">ይግቡ</string>
+    <string name="logging_in">እየገባ ነው...</string>
+    <string name="register_link">መለያ የለዎትም? ይመዝገቡ</string>
+    <string name="already_have_account">አስቀድሞ መለያ አለዎት? ይግቡ</string>
+    <string name="no_account">መለያ የለዎትም?</string>
+    <string name="register_now">አሁን ይመዝገቡ</string>
+    <string name="full_name">ሙሉ ስም</string>
+    <string name="email">ኢሜይል</string>
+    <string name="password">የይለፍ ቃል</string>
+    <string name="age">ዕድሜ</string>
+    <string name="register">ይመዝገቡ</string>
+    <string name="registration_title">ምዝገባ</string>
+    <string name="error_age_requirement">ለመመዝገብ ቢያንስ 18 ዓመት መሆን አለብዎት</string>
+    <string name="error_required">ይህ መስክ አስፈላጊ ነው</string>
+    <string name="error_invalid_email">የማይሰራ የኢሜይል አድራሻ</string>
+    <string name="error_password_length">የይለፍ ቃል ቢያንስ 6 ቁምፊዎች መሆን አለበት</string>
+    <string name="registering">እየተመዘገበ ነው...</string>
+    <string name="verify_email">ኢሜይልዎን ያረጋግጡ</string>
+    <string name="email_verification_message">መለያዎ ተፈጥሯል ነገር ግን ማረጋገጫ ያስፈልገዋል</string>
+    <string name="email_verification_required">ምዝገባዎ የኢሜይል ማረጋገጫ ያስፈልገዋል። ከመግባትዎ በፊት ኢሜይልዎን ማረጋገጥ አለብዎት።</string>
+    <string name="resend_verification">የማረጋገጫ ኢሜይል እንደገና ይላኩ</string>
+    <string name="verification_sent">የማረጋገጫ ኢሜይል ተልኳል</string>
+    <string name="verification_sent_to">የማረጋገጫ ኢሜይል ወደ %s ተልኳል</string>
+    <string name="verification_check_inbox">እባክዎ የኢሜይል መግቢያዎን እና የስፓም አቃፊዎን ይመልከቱ</string>
+    <string name="verification_not_received">ኢሜይሉን አልተቀበሉም?</string>
+    <string name="understand">ተረድቻለሁ</string>
+    <string name="change_language">ቋንቋ ይቀይሩ</string>
+    
+    <!-- Main Navigation -->
+    <string name="home">ቤት</string>
+    <string name="exercises">ልምምዶች</string>
+    <string name="nutrition">ምግብ</string>
+    <string name="progress">እድገት</string>
+    <string name="more">ተጨማሪ</string>
+    
+    <!-- Home Features -->
+    <string name="today_workout">የዛሬ ልምምድ</string>
+    <string name="start_workout">ልምምድ ጀምር</string>
+    <string name="fitness_stats">የብቃት ስታቲስቲክስ</string>
+    <string name="calories_burned">የተቃጠለ ካሎሪ</string>
+    <string name="workout_time">የልምምድ ጊዜ</string>
+    <string name="completed_workouts">የተጠናቀቁ ልምምዶች</string>
+    <string name="recommended">ለእርስዎ የሚመከር</string>
+    <string name="view_all">ሁሉንም ይመልከቱ</string>
+    <string name="view_all_motivation">ሁሉንም ተነሳሽነት ይመልከቱ</string>
+    <string name="fitness_tips">የብቃት ምክሮች</string>
+    <string name="no_workout_today">ለዛሬ የታቀደ ልምምድ የለም</string>
+    <string name="schedule_workout">ልምምድ ያስይዙ</string>
+    <string name="timer">ሰዓት ቆጣሪ</string>
+    <string name="chat_support">የቻት ድጋፍ</string>
+    <string name="notifications">ማሳወቂያዎች</string>
+    <string name="workout_music">የልምምድ ሙዚቃ</string>
+    <string name="motivation">ተነሳሽነት</string>
+    
+    <!-- More Section -->
+    <string name="profile">መገለጫ</string>
+    <string name="settings">ቅንብሮች</string>
+    <string name="help_support">እገዛ እና ድጋፍ</string>
+    <string name="music">ሙዚቃ</string>
+    <string name="app_version">ፊትላይፍ ቅጂ 1.0</string>
+    <string name="coming_soon">በቅርብ ይመጣል</string>
+    <string name="feature_development">ይህ ባህሪ በልማት ላይ ነው</string>
+    
+    <!-- User/Admin role strings -->
+    <string name="choose_role">ሚና ይምረጡ</string>
+    <string name="user">ተጠቃሚ</string>
+    <string name="admin">አስተዳዳሪ</string>
+    <string name="admin_title">የአስተዳዳሪ ዳሽቦርድ</string>
+    
+    <!-- Admin Interface -->
+    <string name="admin_dashboard">የአስተዳዳሪ ዳሽቦርድ</string>
+    <string name="admin_users">ተጠቃሚዎች</string>
+    <string name="admin_profile">መገለጫ</string>
+    <string name="admin_stats">ስታቲስቲክስ</string>
+    <string name="total_users">ጠቅላላ ተጠቃሚዎች</string>
+    <string name="active_users">ንቁ ተጠቃሚዎች</string>
+    <string name="new_registrations">አዲስ ምዝገባዎች</string>
+    <string name="add_user">ተጠቃሚ ጨምር</string>
+    <string name="edit_user">ተጠቃሚን አስተካክል</string>
+    <string name="delete_user">ተጠቃሚን ሰርዝ</string>
+    <string name="user_id">የተጠቃሚ መታወቂያ</string>
+    <string name="user_role">የተጠቃሚ ሚና</string>
+    <string name="user_status">ሁኔታ</string>
+    <string name="save_changes">ለውጦቹን አስቀምጥ</string>
+    <string name="cancel">ተወው</string>
+    <string name="confirm_delete">መሰረዝ ያረጋግጡ</string>
+    <string name="confirm_delete_message">ይህን ተጠቃሚ መሰረዝ መፈለግዎን እርግጠኛ ነዎት? ይህ እርምጃ ሊመለስ አይችልም።</string>
+    <string name="search_users">ተጠቃሚዎችን ይፈልጉ</string>
+    <string name="update_profile">መገለጫን አዘምን</string>
+    <string name="admin_name">የአስተዳዳሪ ስም</string>
+    <string name="admin_email">የአስተዳዳሪ ኢሜይል</string>
+    <string name="current_password">አሁን ያለው የይለፍ ቃል</string>
+    <string name="new_password">አዲስ የይለፍ ቃል</string>
+    <string name="confirm_password">የይለፍ ቃል ያረጋግጡ</string>
+    <string name="profile_updated">መገለጫ በተሳካ ሁኔታ ተዘምኗል</string>
+    <string name="password_mismatch">አዲስ የይለፍ ቃሎች አይዛመዱም</string>
+    <string name="wrong_password">አሁን ያለው የይለፍ ቃል ትክክል አይደለም</string>
+    
+    <!-- Add string for logout -->
+    <string name="logout">ውጣ</string>
+    
+    <!-- Workout Session -->
+    <string name="workout_session">የልምምድ ክፍለ ጊዜ</string>
+    <string name="session_history">የክፍለ ጊዜ ታሪክ</string>
+    <string name="recent_sessions">የቅርብ ጊዜ ክፍለ ጊዜዎች</string>
+    <string name="view_all_sessions">ሁሉንም ክፍለ ጊዜዎች ይመልከቱ</string>
+    <string name="session_details">የክፍለ ጊዜ ዝርዝሮች</string>
+    <string name="start_session">ክፍለ ጊዜ ጀምር</string>
+    <string name="end_session">ክፍለ ጊዜ አጠናቅቅ</string>
+    <string name="session_type">የክፍለ ጊዜ አይነት</string>
+    <string name="session_duration">የጊዜ ርዝመት</string>
+    <string name="session_calories">የተቃጠለ ካሎሪ</string>
+    <string name="session_date">ቀን</string>
+    <string name="session_notes">ማስታወሻዎች</string>
+    <string name="add_note">ማስታወሻ ጨምር</string>
+    <string name="no_sessions">እስካሁን የልምምድ ክፍለ ጊዜዎች የሉም</string>
+    <string name="session_in_progress">ክፍለ ጊዜ በሂደት ላይ ነው</string>
+    
+    <!-- Exercise Management -->
+    <string name="exercises_management">የልምምድ አስተዳደር</string>
+    <string name="manage_exercises_description">ለፊትኔስ መተግበሪያው ልምምዶችን ያክሉ፣ ያርትዑ እና ይሰርዙ</string>
+    <string name="search_exercises">ልምምዶችን ይፈልጉ…</string>
+    <string name="add_exercise">ልምምድ ጨምር</string>
+    <string name="edit_exercise">ልምምድ አርትዕ</string>
+    <string name="delete_exercise">ልምምድ ሰርዝ</string>
+    <string name="exercise_name">የልምምድ ስም</string>
+    <string name="exercise_description">መግለጫ</string>
+    <string name="category">ምድብ፡</string>
+    <string name="difficulty">ደረጃ፡</string>
+    <string name="duration_min">ጊዜ (ደቂቃ)</string>
+    <string name="calories">ካሎሪዎች</string>
+    <string name="duration_minutes">%d ደቂቃ</string>
+    <string name="calories_burned_format">%d ካል</string>
+    <string name="save">አስቀምጥ</string>
+    
+    <!-- Category Management -->
+    <string name="category_management">የምድብ አስተዳደር</string>
+    <string name="manage_categories_description">የልምምድ ምድቦችን ያክሉ፣ ያርትዑ እና ይሰርዙ</string>
+    <string name="search_categories">ምድቦችን ይፈልጉ…</string>
+    <string name="add_category">ምድብ ጨምር</string>
+    <string name="edit_category">ምድብ አርትዕ</string>
+    <string name="delete_category">ምድብ ሰርዝ</string>
+    <string name="category_name">የምድብ ስም</string>
+    <string name="manage_categories">ምድቦችን አስተዳድር</string>
+    
+    <!-- Nutrition Management -->
+    <string name="nutrition_management">የምግብ አስተዳደር</string>
+    <string name="manage_nutrition_description">የምግብ ዓይነቶችን ያክሉ፣ ያርትዑ እና ይሰርዙ</string>
+    <string name="search_nutrition">ምግብ ይፈልጉ…</string>
+    <string name="add_nutrition">ምግብ ጨምር</string>
+    <string name="edit_nutrition">ምግብ አርትዕ</string>
+    <string name="delete_nutrition">ምግብ ሰርዝ</string>
+    <string name="nutrition_name">የምግብ ስም</string>
+    <string name="nutrition_description">መግለጫ</string>
+    <string name="nutrition_calories">ካሎሪዎች</string>
+    <string name="nutrition_protein">ፕሮቲን (ግራም)</string>
+    <string name="nutrition_carbs">ካርቦሃይድሬት (ግራም)</string>
+    <string name="nutrition_fat">ስብ (ግራም)</string>
+    <string name="nutrition_ingredients">ንጥረ ነገሮች</string>
+    <string name="nutrition_preparation">አዘገጃጀት</string>
+    <string name="nutrition_benefits">ለጤና ጠቀሜታዎች</string>
+    
+    <!-- Statistics Management -->
+    <string name="statistics_management">የተጠቃሚ ስታቲስቲክስ</string>
+    <string name="manage_statistics_description">የተጠቃሚ የአካል ብቃት ስታቲስቲክስ ይመልከቱ እና ያስተዳድሩ</string>
+    <string name="search_statistics">የተጠቃሚ ስታቲስቲክስ ይፈልጉ…</string>
+    <string name="add_statistics">ስታቲስቲክስ ጨምር</string>
+    <string name="edit_statistics">ስታቲስቲክስ አርትዕ</string>
+    <string name="delete_statistics">ስታቲስቲክስ ሰርዝ</string>
+    <string name="user_weight">ክብደት (ኪ.ግ)</string>
+    <string name="user_height">ቁመት (ሴ.ሜ)</string>
+    <string name="user_bmi">BMI</string>
+    <string name="user_steps">እርምጃዎች</string>
+    <string name="user_distance">ርቀት (ኪ.ሜ)</string>
+    <string name="user_active_minutes">ንቁ ደቂቃዎች</string>
+    <string name="user_water_intake">የውሃ ፍጆታ (ሚ.ሊ)</string>
+    <string name="user_sleep">እንቅልፍ (ሰዓታት)</string>
+    
+    <!-- Difficulty levels -->
+    <string-array name="difficulty_levels">
+        <item>ጀማሪ</item>
+        <item>መካከለኛ</item>
+        <item>ከፍተኛ</item>
+    </string-array>
+    
+    <!-- Nutrition categories -->
+    <string-array name="nutrition_categories">
+        <item>ቁርስ</item>
+        <item>ምሳ</item>
+        <item>እራት</item>
+        <item>መክሰስ</item>
+        <item>ተጨማሪ</item>
+    </string-array>
+
+    <string name="manage_users">ተጠቃሚዎችን አስተዳድር</string>
+    <string name="manage_exercises">ልምምዶችን አስተዳድር</string>
+    <string name="manage_nutrition">ምግብን አስተዳድር</string>
+    
+    <!-- Progress Feature -->
+    <string name="overall_progress">አጠቃላይ እድገት</string>
+    <string name="exercise_progress">የልምምድ እድገት</string>
+    <string name="no_progress_yet">እስካሁን የተመዘገበ እድገት የለም። እድገትዎን ለመከታተል አንዳንድ ልምምዶችን ያጠናቅቁ!</string>
+    <string name="default_percentage">0%</string>
+    <string name="overall_progress_format">%d%%</string>
+    <string name="percentage_format">%d%%</string>
+    <string name="completion_count_format">%d ጊዜ ተጠናቅቋል</string>
+    <string name="exercise_image">የልምምድ ምስል</string>
+    <string name="weekly_progress">ሳምንታዊ እድገት</string>
+    <string name="placeholder_exercise">የልምምድ ምስል ቦታ ያዢ</string>
+
+    <!-- Additional strings needed for nutritionist interface -->
+    <string name="profile_image">የመገለጫ ምስል</string>
+    <string name="dashboard">ዳሽቦርድ</string>
+    <string name="feedback">አስተያየት</string>
+    <string name="about">ስለ</string>
+
+    <!-- Timer Screen -->
+    <string name="start">ጀምር</string>
+    <string name="pause">ለአፍታ አቁም</string>
+    <string name="resume">ቀጥል</string>
+    <string name="reset">ዳግም አስጀምር</string>
+    <string name="done">ተጠናቋል</string>
+    <string name="back">ተመለስ</string>
+    <string name="exercise_timer">የልምምድ ሰዓት ቆጣሪ</string>
+    <string name="start_timer">ሰዓት ቆጣሪ ጀምር</string>
+    <string name="set_time">አዘጋጅ</string>
+    <string name="hours_hint">ሰዓታት</string>
+    <string name="minutes_hint">ደቂቃዎች</string>
+    <string name="seconds_hint">ሰከንዶች</string>
+    <string name="custom_time_set">ግላዊ ጊዜ ተዘጋጅቷል</string>
+    <string name="invalid_time">እባክዎ ትክክለኛ ጊዜ ያስገቡ</string>
+    
+    <!-- Exercise Durations -->
+    <string-array name="exercise_durations">
+        <item>አጭር (5 ደቂቃ)</item>
+        <item>መካከለኛ (10 ደቂቃ)</item>
+        <item>ረጅም (15 ደቂቃ)</item>
+        <item>ግላዊ (20 ደቂቃ)</item>
+    </string-array>
+
+    <!-- Music Management -->
+    <string name="music_management">የሙዚቃ አስተዳደር</string>
+    <string name="manage_music_description">የልምምድ ሙዚቃዎችን ያክሉ፣ ያርትዑ እና ይሰርዙ</string>
+    <string name="search_music">ሙዚቃ ይፈልጉ…</string>
+    <string name="add_music">ሙዚቃ ጨምር</string>
+    <string name="edit_music">ሙዚቃ አርትዕ</string>
+    <string name="delete_music">ሙዚቃ ሰርዝ</string>
+    <string name="music_title">ርዕስ</string>
+    <string name="music_artist">አርቲስት</string>
+    <string name="music_energy_level">የኃይል ደረጃ</string>
+    <string name="music_url">የሙዚቃ URL</string>
+    <string name="music_image_url">የሽፋን ምስል URL</string>
+    <string name="music_duration">ጊዜ (ሰከንዶች)</string>
+    <string name="confirm_delete_music">ይህን የሙዚቃ ዘፈን መሰረዝ መፈለግዎን እርግጠኛ ነዎት?</string>
+    <string name="manage_music">ሙዚቃ አስተዳድር</string>
+    <string name="no_music_found">ምንም የሙዚቃ ዘፈኖች አልተገኙም</string>
+    
+    <!-- Energy levels -->
+    <string-array name="energy_levels">
+        <item>ዝቅተኛ ኃይል</item>
+        <item>መካከለኛ ኃይል</item>
+        <item>ከፍተኛ ኃይል</item>
+    </string-array>
+    
+    <!-- Music Upload -->
+    <string name="audio_file">የድምፅ ፋይል</string>
+    <string name="cover_image">የሽፋን ምስል</string>
+    <string name="upload_audio">ድምፅ ስቀል</string>
+    <string name="upload_image">ምስል ስቀል</string>
+    <string name="audio_uploaded">ድምፅ ተሰቅሏል</string>
+    <string name="image_uploaded">ምስል ተሰቅሏል</string>
+    <string name="replace_audio">ድምፅ ተካ</string>
+    <string name="replace_image">ምስል ተካ</string>
+    <string name="save_to_user_home">በተጠቃሚ መነሻ ላይ አስቀምጥ</string>
+    <string name="low_energy">ዝቅተኛ ኃይል</string>
+    <string name="medium_energy">መካከለኛ ኃይል</string>
+    <string name="high_energy">ከፍተኛ ኃይል</string>
+
+    <!-- Music Player -->
+    <string name="all">ሁሉም</string>
+    <string name="show_home_music">የቤት ሙዚቃ አሳይ</string>
+    <string name="show_all_music">ሁሉንም ሙዚቃ አሳይ</string>
+    <string name="no_home_music_found">በመነሻዎ ላይ ምንም ሙዚቃ አልተገኘም</string>
+    
+    <!-- Navigation Drawer -->
+    <string name="navigation_drawer_open">የአሰሳ መሳቢያ ክፈት</string>
+    <string name="navigation_drawer_close">የአሰሳ መሳቢያ ዝጋ</string>
+
+    <!-- Forgot Password -->
+    <string name="forgot_password">የይለፍ ቃል ረሱ?</string>
+    <string name="password_reset">የይለፍ ቃል ዳግም አዘጋጅ</string>
+    <string name="password_reset_email_sent">የይለፍ ቃል ዳግም ማዘጋጃ ኢሜይል ተልኳል</string>
+    <string name="password_reset_email_sent_instructions">የይለፍ ቃልዎን ለዳግም ማዘጋጀት መመሪያዎችን ወደ ኢሜይል አድራሻዎ ልከናል። እባክዎ የኢሜይል መግቢያዎን እና የስፓም አቃፊዎን ይመልከቱ።</string>
+    <string name="password_reset_email_failed">የይለፍ ቃል ዳግም ማዘጋጃ ኢሜይል መላክ አልተሳካም</string>
+    <string name="enter_email_for_reset">የይለፍ ቃል ዳግም ማዘጋጃ መመሪያዎችን ለመቀበል የኢሜይል አድራሻዎን ያስገቡ</string>
+    <string name="password_reset_timeout">ጥያቄው ከሚጠበቀው ጊዜ በላይ እየወሰደ ነው። እባክዎ የበይነመረብ ግንኙነትዎን ያረጋግጡ።</string>
+    <string name="send">ላክ</string>
+
+    <!-- Rating strings -->
+    <string name="ratings">ደረጃዎች</string>
+    <string name="add_rating">ደረጃ አክል</string>
+    <string name="edit_rating">ደረጃ አርትዕ</string>
+    <string name="your_rating">የእርስዎ ደረጃ</string>
+    <string name="your_comment">አስተያየትዎ (አማራጭ)</string>
+    <string name="comment_hint">ስለ መተግበሪያው ያለዎትን ተሞክሮ ያካፍሉ…</string>
+    <string name="edit">አርትዕ</string>
+    <string name="no_ratings_yet">እስካሁን ምንም ደረጃዎች የሉም። መጀመሪያ ደረጃ ሰጪ ይሁኑ!</string>
+    <string name="average_rating">አማካይ ደረጃ: %.1f</string>
+    <string name="average_rating_placeholder">አማካይ ደረጃ: 0.0</string>
+    <string name="rating_tip">መተግበሪያችንን እንድናሻሽለው ይመድቡት!</string>
+    <string name="rating_added_successfully">ደረጃ በተሳካ ሁኔታ ተጨምሯል</string>
+    <string name="rating_updated_successfully">ደረጃ በተሳካ ሁኔታ ተዘምኗል</string>
+    <string name="failed_to_load_ratings">ደረጃዎችን መጫን አልተቻለም</string>
+    <string name="failed_to_add_rating">ደረጃ ማከል አልተሳካም</string>
+    <string name="failed_to_update_rating">ደረጃ ማዘመን አልተሳካም</string>
+    <string name="please_select_rating">እባክዎ ደረጃ ይምረጡ</string>
+    <string name="error_checking_rating">የደረጃዎን መፈተሽ ስህተት</string>
+    <string name="failed_to_get_user_data">የተጠቃሚ ውሂብን ማግኘት አልተሳካም</string>
+
+    <!-- Add essential button translations -->
+    <string name="version">ስሪት %s</string>
+    <string name="arrow_right">ቀጣይ</string>
+</resources>

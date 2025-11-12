@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn="navigation_view">
+
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_dashboard"
+            android:icon="@android:drawable/ic_menu_manage"
+            android:title="Dashboard" />
+        <item
+            android:id="@+id/nav_profile"
+            android:icon="@android:drawable/ic_menu_myplaces"
+            android:title="My Profile" />
+        <item
+            android:id="@+id/nav_clients"
+            android:icon="@android:drawable/ic_menu_myplaces"
+            android:title="My Clients" />
+        <item
+            android:id="@+id/nav_exercises"
+            android:icon="@android:drawable/ic_menu_agenda"
+            android:title="Exercise Management" />
+        <item
+            android:id="@+id/nav_music_management"
+            android:icon="@android:drawable/ic_menu_agenda"
+            android:title="Music Management" />
+    </group>
+</menu> 

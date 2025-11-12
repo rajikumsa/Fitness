@@ -1,0 +1,366 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Fitness</string>
+    
+    <!-- Welcome Screen -->
+    <string name="welcome_title">Baga Nagaan Ethio Fitnessitti Dhuftan</string>
+    <string name="welcome_desc">Imala qaamaa keessan itti jalqabaa</string>
+    <string name="nutrition_title">Nyaata Keessan Hordofaa</string>
+    <string name="nutrition_desc">Nyaata keessan galmeessaa</string>
+    <string name="progress_title">Fooyya Waliin Fooyya</string>
+    <string name="progress_desc">Galma qaamaa keessanii hordofaa</string>
+    <string name="btn_next">Itti Aansaa</string>
+    <string name="btn_get_started">Eegalaa</string>
+    <string name="next">Itti Aansaa</string>
+    <string name="welcome_image_description">Suuraa fuula simanna</string>
+    
+    <!-- Login and Registration -->
+    <string name="login_title">Seeni</string>
+    <string name="login">Seeni</string>
+    <string name="logging_in">Seenaa jira...</string>
+    <string name="register_link">Akkaawuntii hin qabdu? Galmaa\'i</string>
+    <string name="already_have_account">Akkaawuntii duraan qabdaa? Seeni</string>
+    <string name="no_account">Akkaawuntii hin qabdu?</string>
+    <string name="register_now">Ammayyuu Galmaa\'i</string>
+    <string name="change_language">Afaan Jijjiiri</string>
+    <string name="full_name">Maqaa Guutuu</string>
+    <string name="email">Imeelii</string>
+    <string name="password">Jecha Icciitii</string>
+    <string name="age">Umrii</string>
+    <string name="register">Galmaa\'i</string>
+    <string name="registering">Galmaa\'aa jira...</string>
+    <string name="registration_title">Galmee</string>
+    <string name="error_required">Bakka kana guutuu barbaachisaadha</string>
+    <string name="error_invalid_email">Teessoon imeelii sirrii miti</string>
+    <string name="error_password_length">Jecha icciitii kamii yoo xiqqaate qubee 6 qabaachuu qaba</string>
+    <string name="error_age_requirement">Galmaa\'uuf umriin kee waggaa 18 ol ta\'uu qaba</string>
+    <string name="verify_email">Imeelii Kee Mirkaneessi</string>
+    <string name="email_verification_message">Herrega kee uumameera garuu mirkaneessa barbaada</string>
+    <string name="email_verification_required">Galmeen kee mirkaneessa imeelii barbaada. Seenuun dura imeelii kee mirkaneessuu qabda.</string>
+    <string name="resend_verification">Imeelii Mirkaneessaa Irra Ergi</string>
+    <string name="verification_sent">Imeeliin mirkaneessaa ergameera</string>
+    <string name="verification_sent_to">Imeeliin mirkaneessaa gara %s ergameera</string>
+    <string name="verification_check_inbox">Mee sagantaa imeelii fi folder spam kee ilaali</string>
+    <string name="verification_not_received">Imeelii hin arganne?</string>
+    <string name="understand">Nan Hubadha</string>
+    
+    <!-- Forgot Password -->
+    <string name="forgot_password">Jecha Icciitii Dagatte?</string>
+    <string name="password_reset">Jecha Icciitii Irra Kaa\'uu</string>
+    <string name="password_reset_email_sent">Imeeliin Jecha Icciitii Irra Kaa\'uu Ergameera</string>
+    <string name="password_reset_email_sent_instructions">Qajeelfama jecha icciitii irra kaa\'uu gara teessoo imeelii keetti ergineerra. Mee bakka imeelii fi folder spam kee ilaali.</string>
+    <string name="password_reset_email_failed">Imeelii jecha icciitii irra kaa\'uu erguun hin dandaamne</string>
+    <string name="enter_email_for_reset">Teessoo imeelii kee galchi qajeelfama jecha icciitii irra kaa\'uu argachuuf</string>
+    <string name="password_reset_timeout">Gaaffiin kee yeroo eegame caala fudhachaa jira. Mee quunnamtii interneetii kee mirkaneessi.</string>
+    <string name="send">Ergii</string>
+
+    <!-- User/Admin role strings -->
+    <string name="choose_role">Gahee Filadhu</string>
+    <string name="user">Fayyadamaa</string>
+    <string name="admin">Bulchaa</string>
+    <string name="admin_title">Daashboordii Bulchaa</string>
+    
+    <!-- Admin Interface -->
+    <string name="admin_dashboard">Daashboordii Bulchaa</string>
+    <string name="admin_users">Fayyadamtoota</string>
+    <string name="admin_profile">Profaayilii</string>
+    <string name="admin_stats">Istaatiksii</string>
+    <string name="total_users">Fayyadamtoota Waliigalaa</string>
+    <string name="active_users">Fayyadamtoota Hojjataa</string>
+    <string name="new_registrations">Galmee Haaraa</string>
+    <string name="add_user">Fayyadamaa Dabalaa</string>
+    <string name="edit_user">Fayyadamaa Gulaali</string>
+    <string name="delete_user">Fayyadamaa Haquu</string>
+    <string name="user_id">ID Fayyadamaa</string>
+    <string name="user_role">Gahee Fayyadamaa</string>
+    <string name="user_status">Haala</string>
+    <string name="save_changes">Jijjiirama Olkaayii</string>
+    <string name="confirm_delete">Haquu Mirkaneessi</string>
+    <string name="confirm_delete_message">Fayyadamaa kana haquuf qabda mirkaneessitaa? Gocha kana deebisuu hin dandeessu.</string>
+    <string name="search_users">Fayyadamtoota Barbaadi</string>
+    <string name="update_profile">Profaayilii Haaromsi</string>
+    <string name="admin_name">Maqaa Bulchaa</string>
+    <string name="admin_email">Imeelii Bulchaa</string>
+    <string name="current_password">Jecha Icciitii Ammaa</string>
+    <string name="new_password">Jecha Icciitii Haaraa</string>
+    <string name="confirm_password">Jecha Icciitii Mirkaneessi</string>
+    <string name="profile_updated">Profaayiliin milkaa\'inaan haaromfameera</string>
+    <string name="password_mismatch">Jecha icciitii haaraan wal hin simu</string>
+    <string name="wrong_password">Jecha icciitii ammaa sirrii miti</string>
+    <string name="manage_users">Fayyadamtoota Bulchi</string>
+    <string name="manage_exercises">Shaakala Bulchi</string>
+    <string name="manage_nutrition">Nyaata Bulchi</string>
+
+    <!-- Navigation Drawer -->
+    <string name="navigation_drawer_open">Gola naannoo bani</string>
+    <string name="navigation_drawer_close">Gola naannoo cufi</string>
+    
+    <!-- User Home -->
+    <string name="home">Mana</string>
+    <string name="exercises">Shaakala</string>
+    <string name="nutrition">Nyaata</string>
+    <string name="progress">Fooyya</string>
+    <string name="more">Caalaa</string>
+    
+    <!-- More Section -->
+    <string name="profile">Profaayilii</string>
+    <string name="settings">Qindaa\'inoota</string>
+    <string name="help_support">Gargaarsa fi Deeggarsa</string>
+    <string name="music">Muuziqaa</string>
+    <string name="app_version">FitLife v1.0</string>
+    <string name="coming_soon">Yeroo Dhihoo Dhufaa Jira</string>
+    <string name="feature_development">Amalli kun qorannoo jalaa jira</string>
+    <string name="dashboard">Daashboordii</string>
+    <string name="feedback">Yaada Deebii</string>
+    <string name="about">Waa\'ee Keenya</string>
+    <string name="profile_image">Suuraa profaayilii</string>
+
+    <!-- Exercise Management -->
+    <string name="exercises_management">Bulchiinsa Shaakala</string>
+    <string name="manage_exercises_description">Shaakalota appii fitnessiitiif dabaluu, gulaaluu, fi haquu</string>
+    <string name="search_exercises">Shaakala barbaadi…</string>
+    <string name="add_exercise">Shaakala Dabali</string>
+    <string name="edit_exercise">Shaakala Gulaali</string>
+    <string name="delete_exercise">Shaakala Haquu</string>
+    <string name="exercise_name">Maqaa Shaakala</string>
+    <string name="exercise_description">Ibsa</string>
+    <string name="category">Gosoota:</string>
+    <string name="difficulty">Ulfaatina:</string>
+    <string name="duration_min">Yeroo (daqiiqaa)</string>
+    <string name="calories">Kalorii</string>
+    <string name="duration_minutes">daqiiqaa %d</string>
+    <string name="calories_burned_format">%d kal</string>
+    
+    <!-- Category Management -->
+    <string name="category_management">Bulchiinsa Gosoota</string>
+    <string name="manage_categories_description">Gosoota shaakalaa dabaluu, gulaaluu, fi haquu</string>
+    <string name="search_categories">Gosoota barbaadi…</string>
+    <string name="add_category">Gosota Dabali</string>
+    <string name="edit_category">Gosota Gulaali</string>
+    <string name="delete_category">Gosota Haquu</string>
+    <string name="category_name">Maqaa Gosota</string>
+    <string name="manage_categories">Gosoota Bulchi</string>
+    
+    <!-- Music Management -->
+    <string name="music_management">Bulchiinsa Muuziqaa</string>
+    <string name="manage_music_description">Muuziqaa shaakalaa dabaluu, gulaaluu, fi haquu</string>
+    <string name="search_music">Muuziqaa barbaadi…</string>
+    <string name="add_music">Muuziqaa Dabali</string>
+    <string name="edit_music">Muuziqaa Gulaali</string>
+    <string name="delete_music">Muuziqaa Haquu</string>
+    <string name="music_title">Mata duree</string>
+    <string name="music_artist">Artistii</string>
+    <string name="music_energy_level">Sadarkaa Humna</string>
+    <string name="music_url">Teessoo Muuziqaa</string>
+    <string name="music_image_url">Teessoo Suuraa</string>
+    <string name="music_duration">Dheerina (sekoondii)</string>
+    <string name="confirm_delete_music">Muuziqaa kana haquuf qabda mirkaneessitaa?</string>
+    <string name="manage_music">Muuziqaa Bulchi</string>
+    <string name="no_music_found">Muuziqaan hin argamne</string>
+    
+    <!-- Music Player -->
+    <string name="all">Hunda</string>
+    <string name="show_home_music">Muuziqaa Mana Agarsiisi</string>
+    <string name="show_all_music">Muuziqaa Hunda Agarsiisi</string>
+    <string name="no_home_music_found">Mana kee keessatti muuziqaan hin argamne</string>
+    
+    <!-- Music Upload -->
+    <string name="audio_file">Faayilii Sagalee</string>
+    <string name="cover_image">Suuraa Haguugaa</string>
+    <string name="upload_audio">Sagalee Olkaasi</string>
+    <string name="upload_image">Suuraa Olkaasi</string>
+    <string name="audio_uploaded">Sagaleen Olkaafameera</string>
+    <string name="image_uploaded">Suuraan Olkaafameera</string>
+    <string name="replace_audio">Sagalee Bakka Buusi</string>
+    <string name="replace_image">Suuraa Bakka Buusi</string>
+    <string name="save_to_user_home">Mana Fayyadamaa Olkaa\'i</string>
+    <string name="low_energy">Humna Gadi-aanaa</string>
+    <string name="medium_energy">Humna Giddu-galeessa</string>
+    <string name="high_energy">Humna Ol-aanaa</string>
+    
+    <!-- Nutrition Management -->
+    <string name="nutrition_management">Bulchiinsa Nyaata</string>
+    <string name="manage_nutrition_description">Odeeffannoo nyaata dabaluu, gulaaluu, fi haquu</string>
+    <string name="search_nutrition">Nyaata barbaadi…</string>
+    <string name="add_nutrition">Nyaata Dabali</string>
+    <string name="edit_nutrition">Nyaata Gulaali</string>
+    <string name="delete_nutrition">Nyaata Haquu</string>
+    <string name="nutrition_name">Maqaa Nyaata</string>
+    <string name="nutrition_description">Ibsa</string>
+    <string name="nutrition_calories">Kalorii</string>
+    <string name="nutrition_protein">Protinii (g)</string>
+    <string name="nutrition_carbs">Karbohaaydreeti (g)</string>
+    <string name="nutrition_fat">Gaadii (g)</string>
+    <string name="nutrition_ingredients">Midhaan</string>
+    <string name="nutrition_preparation">Qophii</string>
+    <string name="nutrition_benefits">Faayidaa Fayyaa</string>
+    
+    <!-- Statistics Management -->
+    <string name="statistics_management">Istaatiksii Fayyadamaa</string>
+    <string name="manage_statistics_description">Istaatiksii qaamaa fayyadamtoota ilaaluu fi bulchuu</string>
+    <string name="search_statistics">Istaatiksii fayyadamaa barbaadi…</string>
+    <string name="add_statistics">Istaatiksii Dabali</string>
+    <string name="edit_statistics">Istaatiksii Gulaali</string>
+    <string name="delete_statistics">Istaatiksii Haquu</string>
+    <string name="user_weight">Ulfaatina (kg)</string>
+    <string name="user_height">Dheerina (cm)</string>
+    <string name="user_bmi">BMI</string>
+    <string name="user_steps">Tarkaanfii</string>
+    <string name="user_distance">Fageenya (km)</string>
+    <string name="user_active_minutes">Daqiiqaa Hojii</string>
+    <string name="user_water_intake">Dhugaatii Bishaan (ml)</string>
+    <string name="user_sleep">Rafuu (saatiiwwan)</string>
+    
+    <!-- Timer Screen -->
+    <string name="start">Jalqabi</string>
+    <string name="pause">Dhaabi</string>
+    <string name="resume">Itti Fufuu</string>
+    <string name="reset">Irra Jalqabi</string>
+    <string name="done">Xumurame</string>
+    <string name="back">Duubatti</string>
+    <string name="exercise_timer">Sa\'atii Shaakala</string>
+    <string name="start_timer">Sa\'atii Jalqabi</string>
+    <string name="set_time">Qabsiisi</string>
+    <string name="hours_hint">Sa\'aatiiwwan</string>
+    <string name="minutes_hint">Daqiiqaawwan</string>
+    <string name="seconds_hint">Sekoondiwwan</string>
+    <string name="custom_time_set">Yeroo ofii qabsiifame</string>
+    <string name="invalid_time">Mee yeroo sirrii galchaa</string>
+    
+    <!-- Workout Session -->
+    <string name="workout_session">Kutaa Shaakala</string>
+    <string name="session_history">Seenaa Kutaa</string>
+    <string name="recent_sessions">Kutaalee Yeroo Dhihoo</string>
+    <string name="view_all_sessions">Kutaalee Hundaa Ilaali</string>
+    <string name="session_details">Ibsa Kutaa</string>
+    <string name="start_session">Kutaa Jalqabi</string>
+    <string name="end_session">Kutaa Xumuri</string>
+    <string name="session_type">Gosa Kutaa</string>
+    <string name="session_duration">Yeroo</string>
+    <string name="session_calories">Kalorii Gubatame</string>
+    <string name="session_date">Guyyaa</string>
+    <string name="session_notes">Yaadannoo</string>
+    <string name="add_note">Yaadannoo Dabalaa</string>
+    <string name="no_sessions">Hanga ammaa kutaaleen shaakala hin jiran</string>
+    <string name="session_in_progress">Kutaan hojii irra jira</string>
+    
+    <!-- Home Features -->
+    <string name="today_workout">Shaakala Haraa</string>
+    <string name="start_workout">Shaakala Jalqabaa</string>
+    <string name="fitness_stats">Lakkoofsa Fitness</string>
+    <string name="calories_burned">Kalorii Gubatame</string>
+    <string name="workout_time">Yeroo Shaakala</string>
+    <string name="completed_workouts">Shaakaloota Xumuraman</string>
+    <string name="recommended">Isiniif Gorsamoo</string>
+    <string name="motivation">Kakaaumsa</string>
+    <string name="view_all">Hunda Ilaali</string>
+    <string name="view_all_motivation">Kakaaumsa Hunda Ilaali</string>
+    <string name="fitness_tips">Gorsa Fitness</string>
+    <string name="no_workout_today">Shaakalli haraaf karoorfame hin jiru</string>
+    <string name="schedule_workout">Shaakala Karoorsaa</string>
+    <string name="timer">Saatii Hordofaa</string>
+    <string name="chat_support">Gargaarsa Hasaa</string>
+    <string name="notifications">Beeksisota</string>
+    <string name="workout_music">Muuziqaa Shaakala</string>
+    
+    <!-- Progress Section -->
+    <string name="overall_progress">Fooyya Waliigalaa</string>
+    <string name="exercise_progress">Fooyya Shaakala</string>
+    <string name="no_progress_yet">Hanga ammaatti hin galmoofne</string>
+    <string name="default_percentage">0%</string>
+    <string name="overall_progress_format">%d%%</string>
+    <string name="percentage_format">%d%%</string>
+    <string name="completion_count_format">Yeroo %d xumurameera</string>
+    <string name="exercise_image">Suuraa shaakala</string>
+    <string name="weekly_progress">Fooyya Torbee</string>
+    <string name="placeholder_exercise">Bakka qabattuu suuraa</string>
+    
+    <!-- Essential buttons -->
+    <string name="save">Olkaai</string>
+    <string name="cancel">Dhiisi</string>
+    <string name="version">Versiinii %s</string>
+    <string name="arrow_right">Itti Aansaa</string>
+    
+    <!-- Rating strings -->
+    <string name="ratings">Madaallii</string>
+    <string name="add_rating">Madaallii Dabalaa</string>
+    <string name="edit_rating">Madaallii Gulaali</string>
+    <string name="your_rating">Madaallii Keessan</string>
+    <string name="your_comment">Yaada Keessan</string>
+    <string name="comment_hint">Muuxannoo keessan</string>
+    <string name="edit">Gulaali</string>
+    <string name="no_ratings_yet">Madaalliin hin jiru</string>
+    <string name="average_rating">Madaallii: %.1f</string>
+    <string name="average_rating_placeholder">Madaallii: 0.0</string>
+    <string name="rating_tip">Appii keenya madaalaa</string>
+    <string name="rating_added_successfully">Madaalliin dabalameera</string>
+    <string name="rating_updated_successfully">Madaalliin haaromfameera</string>
+    <string name="failed_to_load_ratings">Madaallii feuun hin dandaamne</string>
+    <string name="failed_to_add_rating">Madaallii dabaluun hin dandaamne</string>
+    <string name="failed_to_update_rating">Madaallii haaromsuun hin dandaamne</string>
+    <string name="please_select_rating">Mee madaallii filaa</string>
+    <string name="error_checking_rating">Dogoggora madaallii</string>
+    <string name="failed_to_get_user_data">Odeeffannoo argachuun hin dandaamne</string>
+    
+    <!-- Add string for logout -->
+    <string name="logout">Ba\'i</string>
+
+    <!-- Exercise section for user home -->
+    <string name="exercise_categories">Gosota Shaakala</string>
+    <string name="popular_exercises">Shaakala Beekamoo</string>
+    <string name="beginner_exercises">Shaakala Jalqabaa</string>
+    <string name="intermediate_exercises">Shaakala Giddu-Galeessaa</string>
+    <string name="advanced_exercises">Shaakala Olaanaa</string>
+    <string name="cardio">Kaardiyoo</string>
+    <string name="strength">Humna</string>
+    <string name="flexibility">Mijeessuu</string>
+    <string name="yoga">Yoogaa</string>
+    <string name="exercise_details">Ibsa Shaakala</string>
+    <string name="exercise_steps">Tartiiba Shaakala</string>
+    <string name="related_exercises">Shaakala Walfakkaataa</string>
+    <string name="start_exercise">Shaakala Jalqabi</string>
+    <string name="favorite_exercises">Shaakala Jaallattan</string>
+    <string name="add_to_favorites">Jaallatamootatti dabali</string>
+    <string name="remove_from_favorites">Jaallatamootarraa haquu</string>
+    <string name="exercise_history">Seenaa Shaakala</string>
+    <string name="filter_exercises">Shaakala Calalii</string>
+    <string name="sort_by">Kanaan Tarsaasi</string>
+    <string name="level">Sadarkaa</string>
+    <string name="time_required">Yeroo Barbaachisu</string>
+    <string name="equipment_needed">Meeshaa Barbaachisu</string>
+    <string name="no_equipment">Meeshaa hin barbaachisu</string>
+    <string name="exercise_benefits">Faayidaa Shaakala</string>
+    <string name="search_result">Firii Barbaacha</string>
+    <string name="no_exercises_found">Shaakalli hin argamne</string>
+    
+    <!-- Nutrition section for user home -->
+    <string name="meal_plan">Karooraa Nyaataa</string>
+    <string name="daily_meals">Nyaata Guyyaa</string>
+    <string name="breakfast">Nyaata Ganama</string>
+    <string name="lunch">Nyaata Guyyaa</string>
+    <string name="dinner">Nyaata Galgalaa</string>
+    <string name="snacks">Nyaata Xinnoo</string>
+    <string name="water_tracker">Hordofaa Bishaan</string>
+    <string name="add_meal">Nyaata Dabali</string>
+    <string name="nutritional_info">Odeeffannoo Nyaataa</string>
+    <string name="calories_per_serving">Kalorii (godhina keessaa)</string>
+    <string name="serving_size">Hamma Godhina</string>
+    <string name="food_categories">Gosota Nyaataa</string>
+    <string name="healthy_recipes">Nyaata Fayyaalessa</string>
+    <string name="diet_tips">Gorsa Soorata</string>
+    <string name="add_water">Bishaan Dabali</string>
+    <string name="today_nutrients">Nyaata Har\'aa</string>
+    <string name="daily_target">Kaayyoo Guyyaa</string>
+    <string name="remaining">Kan Hafe</string>
+    <string name="consumed">Kan Nyaatame</string>
+    <string name="meal_history">Seenaa Nyaataa</string>
+    <string name="create_meal_plan">Karooraa Nyaataa Uumi</string>
+    <string name="personalized_plan">Karooraa Dhuunfaa</string>
+    <string name="favorite_recipes">Nyaata Jaallattan</string>
+    <string name="recipe_details">Ibsa Nyaataa</string>
+    <string name="cooking_time">Yeroo Bilcheessuu</string>
+    <string name="nutrition_goals">Galmoota Nyaataa</string>
+    <string name="track_calories">Kalorii Hordofi</string>
+    <string name="healthy_alternatives">Filannoo Fayyaa</string>
+    <string name="no_meals_found">Nyaanni hin argamne</string>
+</resources>

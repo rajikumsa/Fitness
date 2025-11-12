@@ -1,0 +1,154 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+    // Function to check if user is authenticated
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+    
+    // Function to check if user is an admin
+    function isAdmin() {
+      return isAuthenticated() && 
+        exists(/databases/$(database)/documents/users/$(request.auth.uid)) &&
+        get(/databases/$(database)/documents/users/$(request.auth.uid)).data.role == "admin";
+    }
+    
+    // Function to check if user is accessing their own data
+    function isOwner(userId) {
+      return isAuthenticated() && request.auth.uid == userId;
+    }
+    
+    // Users collection rules
+    match /users/{userId} {
+      // Anyone authenticated can read user profiles
+      // Only admins or the user themselves can write to their profile
+      allow read: if isAuthenticated();
+      allow write: if isAdmin() || isOwner(userId);
+      
+      // Add a special case for the admin to list all users
+      // This is important for admin dashboard
+      match /{allChildren=**} {
+        allow read: if isAdmin();
+      }
+    }
+    
+    // Categories collection rules
+    match /categories/{categoryId} {
+      // Anyone authenticated can read categories
+      // Only admins can create, update, or delete categories
+      allow read: if isAuthenticated();
+      allow write: if isAdmin();
+    }
+    
+    // Exercises collection rules
+    match /exercises/{exerciseId} {
+      // Anyone authenticated can read exercises
+      // Only admins can create, update, or delete exercises
+      allow read: if isAuthenticated();
+      allow write: if isAdmin();
+    }
+    
+    // Statistics collection rules
+    match /statistics/{statisticId} {
+      // Users can read and write their own statistics
+      // Admins can read and write all statistics
+      // Fixed to handle both existing documents (resource.data) and new documents (request.resource.data)
+      allow read: if isAdmin() || 
+        (isAuthenticated() && (resource == null || resource.data.userId == request.auth.uid));
+      allow write: if isAdmin() || 
+        (isAuthenticated() && request.resource.data.userId == request.auth.uid);
+    }
+    
+    // Nutrition collection rules
+    match /nutrition/{nutritionId} {
+      // Anyone authenticated can read nutrition data
+      // Only admins can create, update, or delete nutrition data
+      allow read: if isAuthenticated();
+      allow write: if isAdmin();
+    }
+    
+    // Workouts collection rules
+    match /workouts/{workoutId} {
+      // Anyone authenticated can read workouts
+      // Only admins can create, update, or delete workouts
+      allow read: if isAuthenticated();
+      allow write: if isAdmin();
+    }
+    
+    // Progress collection rules
+    match /progress/{progressId} {
+      // Users can read and write their own progress
+      // Admins can read and write all progress
+      // Fixed to handle both existing documents (resource.data) and new documents (request.resource.data)
+      allow read: if isAdmin() || 
+        (isAuthenticated() && (resource == null || resource.data.userId == request.auth.uid));
+      allow write: if isAdmin() || 
+        (isAuthenticated() && request.resource.data.userId == request.auth.uid);
+    }
+    
+    // Default rule for any other collections
+    match /{document=**} {
+      allow read, write: if false; // Deny access by default for security
+    }
+  }
+} 
+
+// Firebase Storage rules with role-based permissions
+rules_version = '2';
+service firebase.storage {
+  match /b/{bucket}/o {
+    // Default rule - deny all
+    match /{allPaths=**} {
+      allow read, write: if false;
+    }
+    
+    // Helper functions
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+    
+    function getUserData() {
+      return firestore.get(/databases/(default)/documents/users/$(request.auth.uid)).data;
+    }
+    
+    function hasRole(role) {
+      return isAuthenticated() && getUserData().role == role;
+    }
+    
+    function hasPermission(permission) {
+      let userData = getUserData();
+      return isAuthenticated() && 
+        (userData.role == 'admin' || permission in userData.permissions);
+    }
+    
+    // Public images/content accessible to anyone
+    match /public/{imageId} {
+      allow read: if true;
+      allow write: if hasRole('admin');
+    }
+    
+    // Exercise media can be managed by admins and trainers
+    match /exercises/{imageId} {
+      allow read: if isAuthenticated();
+      allow write: if isAuthenticated() && 
+        (hasRole('admin') || 
+         (hasRole('trainer') && hasPermission('manage_exercises')) ||
+         hasPermission('upload_media'));
+    }
+    
+    // Nutrition media can be managed by admins and nutritionists
+    match /nutrition/{imageId} {
+      allow read: if isAuthenticated();
+      allow write: if isAuthenticated() && 
+        (hasRole('admin') || 
+         (hasRole('nutritionist') && hasPermission('manage_nutrition')) ||
+         hasPermission('upload_media'));
+    }
+    
+    // User profile media - users can manage their own
+    match /users/{userId}/{imageId} {
+      allow read: if isAuthenticated();
+      allow write: if isAuthenticated() && (request.auth.uid == userId || hasRole('admin'));
+    }
+  }
+} 

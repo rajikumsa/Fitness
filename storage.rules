@@ -1,0 +1,58 @@
+rules_version = '2';
+service firebase.storage {
+  match /b/{bucket}/o {
+    // Default rule - deny all
+    match /{allPaths=**} {
+      allow read, write: if false;
+    }
+    
+    // Helper functions
+    function isAuthenticated() {
+      return request.auth != null;
+    }
+    
+    function getUserData() {
+      return firestore.get(/databases/(default)/documents/users/$(request.auth.uid)).data;
+    }
+    
+    function hasRole(role) {
+      return isAuthenticated() && getUserData().role == role;
+    }
+    
+    function hasPermission(permission) {
+      let userData = getUserData();
+      return isAuthenticated() && 
+        (userData.role == 'admin' || permission in userData.permissions);
+    }
+    
+    // Public images/content accessible to anyone
+    match /public/{imageId} {
+      allow read: if true;
+      allow write: if hasRole('admin');
+    }
+    
+    // Exercise media can be managed by admins and trainers
+    match /exercises/{imageId} {
+      allow read: if isAuthenticated();
+      allow write: if isAuthenticated() && 
+        (hasRole('admin') || 
+         (hasRole('trainer') && hasPermission('manage_exercises')) ||
+         hasPermission('upload_media'));
+    }
+    
+    // Nutrition media can be managed by admins and nutritionists
+    match /nutrition/{imageId} {
+      allow read: if isAuthenticated();
+      allow write: if isAuthenticated() && 
+        (hasRole('admin') || 
+         (hasRole('nutritionist') && hasPermission('manage_nutrition')) ||
+         hasPermission('upload_media'));
+    }
+    
+    // User profile media - users can manage their own
+    match /users/{userId}/{imageId} {
+      allow read: if isAuthenticated();
+      allow write: if isAuthenticated() && (request.auth.uid == userId || hasRole('admin'));
+    }
+  }
+} 

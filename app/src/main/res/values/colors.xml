@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="colorPrimary">#1B5E20</color>
+    <color name="colorPrimaryDark">#0B2E10</color>
+    <color name="colorPrimaryLight">#2E7D32</color>
+    <color name="colorAccent">#8BC34A</color>
+    <color name="grey">#757575</color>
+    <color name="colorError">#F44336</color>
+    <color name="white_alpha_70">#B3FFFFFF</color>
+    <color name="energy_low">#2196F3</color>
+    <color name="energy_medium">#FF9800</color>
+    <color name="energy_high">#F44336</color>
+    <color name="colorBackground">#F5F7FA</color>
+    <color name="card_blue">#E1F5FE</color>
+    <color name="card_green">#E8F5E9</color>
+    <color name="card_orange">#FFF3E0</color>
+    <color name="dashboardBackground">#F2F6F8</color>
+    <color name="backgroundGray">#F2F6F8</color>
+    <color name="card_color_2">#03A9F4</color>
+    <color name="gold">#000000</color>
+    <color name="dark_gold">#333333</color>
+</resources>

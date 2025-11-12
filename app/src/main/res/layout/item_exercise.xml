@@ -1,0 +1,157 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/exerciseCard"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_marginBottom="12dp"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="2dp"
+    app:strokeWidth="1dp"
+    app:strokeColor="#EEEEEE"
+    app:cardBackgroundColor="@android:color/white">
+
+    <androidx.constraintlayout.widget.ConstraintLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:padding="16dp">
+
+        <ImageView
+            android:id="@+id/exerciseAnimationView"
+            android:layout_width="60dp"
+            android:layout_height="60dp"
+            android:background="@drawable/circle_background"
+            android:backgroundTint="#E0E0E0"
+            android:padding="12dp"
+            android:src="@android:drawable/ic_menu_slideshow"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintStart_toStartOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <ImageView
+            android:id="@+id/videoPlayIndicator"
+            android:layout_width="24dp"
+            android:layout_height="24dp"
+            android:layout_marginTop="4dp"
+            android:layout_marginStart="4dp"
+            android:background="@android:drawable/dialog_holo_light_frame"
+            android:backgroundTint="#80000000"
+            android:padding="4dp"
+            android:src="@android:drawable/ic_media_play"
+            android:tint="@android:color/white"
+            android:visibility="gone"
+            app:layout_constraintStart_toStartOf="@+id/exerciseAnimationView"
+            app:layout_constraintTop_toTopOf="@+id/exerciseAnimationView" />
+
+        <TextView
+            android:id="@+id/exerciseNameText"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginEnd="8dp"
+            android:textColor="@color/colorPrimary"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            app:layout_constraintEnd_toStartOf="@+id/exerciseCompletedCheckbox"
+            app:layout_constraintStart_toEndOf="@+id/exerciseAnimationView"
+            app:layout_constraintTop_toTopOf="parent"
+            tools:text="Push-ups" />
+
+        <TextView
+            android:id="@+id/exerciseDescriptionText"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="4dp"
+            android:layout_marginEnd="8dp"
+            android:textColor="#757575"
+            android:textSize="14sp"
+            app:layout_constraintEnd_toStartOf="@+id/exerciseCompletedCheckbox"
+            app:layout_constraintStart_toEndOf="@+id/exerciseAnimationView"
+            app:layout_constraintTop_toBottomOf="@+id/exerciseNameText"
+            tools:text="Build upper body strength with this classic exercise" />
+
+        <CheckBox
+            android:id="@+id/exerciseCompletedCheckbox"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="8dp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toStartOf="@+id/startTimerButton"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <Button
+            android:id="@+id/startTimerButton"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Start"
+            android:textSize="12sp"
+            app:layout_constraintBottom_toBottomOf="parent"
+            app:layout_constraintEnd_toEndOf="parent"
+            app:layout_constraintTop_toTopOf="parent" />
+
+        <!-- Our custom views for the trainer interface -->
+        <TextView
+            android:id="@+id/exerciseTypeTextView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="8dp"
+            android:background="@android:drawable/dialog_holo_light_frame"
+            android:backgroundTint="#E0E0E0"
+            android:paddingHorizontal="8dp"
+            android:paddingVertical="2dp"
+            android:textColor="#757575"
+            android:textSize="12sp"
+            android:visibility="gone"
+            app:layout_constraintStart_toEndOf="@+id/exerciseAnimationView"
+            app:layout_constraintTop_toBottomOf="@+id/exerciseDescriptionText"
+            tools:text="Strength" 
+            tools:visibility="visible" />
+
+        <TextView
+            android:id="@+id/exerciseDurationTextView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="16dp"
+            android:layout_marginTop="4dp"
+            android:gravity="center_vertical"
+            android:textSize="14sp"
+            android:visibility="gone"
+            app:layout_constraintStart_toEndOf="@+id/exerciseAnimationView"
+            app:layout_constraintTop_toBottomOf="@+id/exerciseTypeTextView"
+            tools:text="15 reps" 
+            tools:visibility="visible" />
+
+        <TextView
+            android:id="@+id/exerciseIntensityTextView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginStart="8dp"
+            android:textColor="@color/energy_medium"
+            android:textSize="14sp"
+            android:textStyle="bold"
+            android:visibility="gone"
+            app:layout_constraintBottom_toBottomOf="@+id/exerciseDurationTextView"
+            app:layout_constraintStart_toEndOf="@+id/exerciseDurationTextView"
+            app:layout_constraintTop_toTopOf="@+id/exerciseDurationTextView"
+            tools:text="Medium" 
+            tools:visibility="visible" />
+
+        <ImageButton
+            android:id="@+id/playButton"
+            android:layout_width="40dp"
+            android:layout_height="40dp"
+            android:background="@drawable/circle_background"
+            android:src="@android:drawable/ic_media_play"
+            android:tint="@android:color/white"
+            android:visibility="gone"
+            app:layout_constraintBottom_toBottomOf="@+id/exerciseAnimationView"
+            app:layout_constraintEnd_toEndOf="@+id/exerciseAnimationView"
+            app:layout_constraintStart_toStartOf="@+id/exerciseAnimationView"
+            app:layout_constraintTop_toTopOf="@+id/exerciseAnimationView" 
+            tools:visibility="visible" />
+    </androidx.constraintlayout.widget.ConstraintLayout>
+</com.google.android.material.card.MaterialCardView>

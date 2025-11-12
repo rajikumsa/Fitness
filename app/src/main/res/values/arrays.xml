@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Meal categories array with "All" option for filters -->
+    <string-array name="meal_categories">
+        <item>All</item>
+        <item>Breakfast</item>
+        <item>Lunch</item>
+        <item>Dinner</item>
+        <item>Snack</item>
+        <item>Supplement</item>
+    </string-array>
+    
+    <!-- Meal categories array without "All" option for adding/editing -->
+    <string-array name="meal_categories_no_all">
+        <item>Breakfast</item>
+        <item>Lunch</item>
+        <item>Dinner</item>
+        <item>Snack</item>
+        <item>Supplement</item>
+    </string-array>
+    
+    <string-array name="exercise_categories">
+        <item>All</item>
+        <item>Strength</item>
+        <item>Heart</item>
+        <item>Obesity</item>
+        <item>Yoga</item>
+    </string-array>
+</resources> 

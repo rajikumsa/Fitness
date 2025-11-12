@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/action_english"
+        android:icon="@drawable/ic_flag_english"
+        android:title="@string/language_english" />
+    <item
+        android:id="@+id/action_amharic"
+        android:icon="@drawable/ic_flag_ethiopia"
+        android:title="@string/language_amharic" />
+    <item
+        android:id="@+id/action_oromifa"
+        android:icon="@drawable/ic_flag_oromia"
+        android:title="@string/language_oromifa" />
+</menu> 

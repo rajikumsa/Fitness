@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "1091842057968",
+    "project_id": "fitnessapp-10c7c",
+    "storage_bucket": "fitnessapp-10c7c.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1091842057968:android:bdda6cd62361372d748435",
+        "android_client_info": {
+          "package_name": "com.arsiuniversity.fitness"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDDbxQFMDwp8UNAGraaCuodD3eaHKWoAYM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

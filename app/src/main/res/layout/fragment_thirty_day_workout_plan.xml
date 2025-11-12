@@ -1,0 +1,496 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.coordinatorlayout.widget.CoordinatorLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@android:color/white">
+
+    <androidx.core.widget.NestedScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        app:layout_behavior="@string/appbar_scrolling_view_behavior">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="16dp">
+
+            <TextView
+                android:id="@+id/planTitleTextView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:text="30-Day Workout Plan"
+                android:textAlignment="center"
+                android:textSize="24sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/clientNameTextView"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                android:text="Creating for: Client Name"
+                android:textAlignment="center"
+                android:textColor="@color/colorPrimary"
+                android:textStyle="italic"
+                android:visibility="gone" />
+
+            <com.google.android.material.card.MaterialCardView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="16dp"
+                app:cardCornerRadius="8dp"
+                app:cardElevation="4dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="vertical"
+                    android:padding="16dp">
+
+                    <TextView
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:text="Plan Details"
+                        android:textSize="18sp"
+                        android:textStyle="bold" />
+
+                    <EditText
+                        android:id="@+id/planNameEditText"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:hint="Plan Name"
+                        android:inputType="text" />
+
+                    <EditText
+                        android:id="@+id/planDescriptionEditText"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:hint="Plan Description"
+                        android:inputType="textMultiLine"
+                        android:lines="3" />
+
+                    <Button
+                        android:id="@+id/savePlanDetailsButton"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:text="Save Plan Details" />
+                </LinearLayout>
+            </com.google.android.material.card.MaterialCardView>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginBottom="8dp"
+                android:text="Tap on a day to add or edit workout details"
+                android:textAlignment="center"
+                android:textStyle="italic" />
+
+            <!-- Week 1 -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="8dp"
+                android:text="Week 1"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <GridLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:columnCount="7"
+                android:rowCount="1">
+
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/day1Card"
+                    style="@style/DayCardStyle"
+                    app:cardBackgroundColor="#E8F5E9">
+
+                    <TextView
+                        style="@style/DayTextStyle"
+                        android:text="Day 1" />
+                </com.google.android.material.card.MaterialCardView>
+
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/day2Card"
+                    style="@style/DayCardStyle"
+                    app:cardBackgroundColor="#E8F5E9">
+
+                    <TextView
+                        style="@style/DayTextStyle"
+                        android:text="Day 2" />
+                </com.google.android.material.card.MaterialCardView>
+
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/day3Card"
+                    style="@style/DayCardStyle"
+                    app:cardBackgroundColor="#E8F5E9">
+
+                    <TextView
+                        style="@style/DayTextStyle"
+                        android:text="Day 3" />
+                </com.google.android.material.card.MaterialCardView>
+
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/day4Card"
+                    style="@style/DayCardStyle"
+                    app:cardBackgroundColor="#E8F5E9">
+
+                    <TextView
+                        style="@style/DayTextStyle"
+                        android:text="Day 4" />
+                </com.google.android.material.card.MaterialCardView>
+
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/day5Card"
+                    style="@style/DayCardStyle"
+                    app:cardBackgroundColor="#E8F5E9">
+
+                    <TextView
+                        style="@style/DayTextStyle"
+                        android:text="Day 5" />
+                </com.google.android.material.card.MaterialCardView>
+
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/day6Card"
+                    style="@style/DayCardStyle"
+                    app:cardBackgroundColor="#E8F5E9">
+
+                    <TextView
+                        style="@style/DayTextStyle"
+                        android:text="Day 6" />
+                </com.google.android.material.card.MaterialCardView>
+
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/day7Card"
+                    style="@style/DayCardStyle"
+                    app:cardBackgroundColor="#E8F5E9">
+
+                    <TextView
+                        style="@style/DayTextStyle"
+                        android:text="Day 7" />
+                </com.google.android.material.card.MaterialCardView>
+            </GridLayout>
+
+            <!-- Week 2 -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="Week 2"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <GridLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:columnCount="7"
+                android:rowCount="1">
+
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/day8Card"
+                    style="@style/DayCardStyle"
+                    app:cardBackgroundColor="#E3F2FD">
+
+                    <TextView
+                        style="@style/DayTextStyle"
+                        android:text="Day 8" />
+                </com.google.android.material.card.MaterialCardView>
+
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/day9Card"
+                    style="@style/DayCardStyle"
+                    app:cardBackgroundColor="#E3F2FD">
+
+                    <TextView
+                        style="@style/DayTextStyle"
+                        android:text="Day 9" />
+                </com.google.android.material.card.MaterialCardView>
+
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/day10Card"
+                    style="@style/DayCardStyle"
+                    app:cardBackgroundColor="#E3F2FD">
+
+                    <TextView
+                        style="@style/DayTextStyle"
+                        android:text="Day 10" />
+                </com.google.android.material.card.MaterialCardView>
+
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/day11Card"
+                    style="@style/DayCardStyle"
+                    app:cardBackgroundColor="#E3F2FD">
+
+                    <TextView
+                        style="@style/DayTextStyle"
+                        android:text="Day 11" />
+                </com.google.android.material.card.MaterialCardView>
+
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/day12Card"
+                    style="@style/DayCardStyle"
+                    app:cardBackgroundColor="#E3F2FD">
+
+                    <TextView
+                        style="@style/DayTextStyle"
+                        android:text="Day 12" />
+                </com.google.android.material.card.MaterialCardView>
+
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/day13Card"
+                    style="@style/DayCardStyle"
+                    app:cardBackgroundColor="#E3F2FD">
+
+                    <TextView
+                        style="@style/DayTextStyle"
+                        android:text="Day 13" />
+                </com.google.android.material.card.MaterialCardView>
+
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/day14Card"
+                    style="@style/DayCardStyle"
+                    app:cardBackgroundColor="#E3F2FD">
+
+                    <TextView
+                        style="@style/DayTextStyle"
+                        android:text="Day 14" />
+                </com.google.android.material.card.MaterialCardView>
+            </GridLayout>
+
+            <!-- Week 3 -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="Week 3"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <GridLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:columnCount="7"
+                android:rowCount="1">
+
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/day15Card"
+                    style="@style/DayCardStyle"
+                    app:cardBackgroundColor="#FFF3E0">
+
+                    <TextView
+                        style="@style/DayTextStyle"
+                        android:text="Day 15" />
+                </com.google.android.material.card.MaterialCardView>
+
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/day16Card"
+                    style="@style/DayCardStyle"
+                    app:cardBackgroundColor="#FFF3E0">
+
+                    <TextView
+                        style="@style/DayTextStyle"
+                        android:text="Day 16" />
+                </com.google.android.material.card.MaterialCardView>
+
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/day17Card"
+                    style="@style/DayCardStyle"
+                    app:cardBackgroundColor="#FFF3E0">
+
+                    <TextView
+                        style="@style/DayTextStyle"
+                        android:text="Day 17" />
+                </com.google.android.material.card.MaterialCardView>
+
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/day18Card"
+                    style="@style/DayCardStyle"
+                    app:cardBackgroundColor="#FFF3E0">
+
+                    <TextView
+                        style="@style/DayTextStyle"
+                        android:text="Day 18" />
+                </com.google.android.material.card.MaterialCardView>
+
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/day19Card"
+                    style="@style/DayCardStyle"
+                    app:cardBackgroundColor="#FFF3E0">
+
+                    <TextView
+                        style="@style/DayTextStyle"
+                        android:text="Day 19" />
+                </com.google.android.material.card.MaterialCardView>
+
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/day20Card"
+                    style="@style/DayCardStyle"
+                    app:cardBackgroundColor="#FFF3E0">
+
+                    <TextView
+                        style="@style/DayTextStyle"
+                        android:text="Day 20" />
+                </com.google.android.material.card.MaterialCardView>
+
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/day21Card"
+                    style="@style/DayCardStyle"
+                    app:cardBackgroundColor="#FFF3E0">
+
+                    <TextView
+                        style="@style/DayTextStyle"
+                        android:text="Day 21" />
+                </com.google.android.material.card.MaterialCardView>
+            </GridLayout>
+
+            <!-- Week 4 -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="Week 4"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <GridLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:columnCount="7"
+                android:rowCount="1">
+
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/day22Card"
+                    style="@style/DayCardStyle"
+                    app:cardBackgroundColor="#F3E5F5">
+
+                    <TextView
+                        style="@style/DayTextStyle"
+                        android:text="Day 22" />
+                </com.google.android.material.card.MaterialCardView>
+
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/day23Card"
+                    style="@style/DayCardStyle"
+                    app:cardBackgroundColor="#F3E5F5">
+
+                    <TextView
+                        style="@style/DayTextStyle"
+                        android:text="Day 23" />
+                </com.google.android.material.card.MaterialCardView>
+
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/day24Card"
+                    style="@style/DayCardStyle"
+                    app:cardBackgroundColor="#F3E5F5">
+
+                    <TextView
+                        style="@style/DayTextStyle"
+                        android:text="Day 24" />
+                </com.google.android.material.card.MaterialCardView>
+
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/day25Card"
+                    style="@style/DayCardStyle"
+                    app:cardBackgroundColor="#F3E5F5">
+
+                    <TextView
+                        style="@style/DayTextStyle"
+                        android:text="Day 25" />
+                </com.google.android.material.card.MaterialCardView>
+
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/day26Card"
+                    style="@style/DayCardStyle"
+                    app:cardBackgroundColor="#F3E5F5">
+
+                    <TextView
+                        style="@style/DayTextStyle"
+                        android:text="Day 26" />
+                </com.google.android.material.card.MaterialCardView>
+
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/day27Card"
+                    style="@style/DayCardStyle"
+                    app:cardBackgroundColor="#F3E5F5">
+
+                    <TextView
+                        style="@style/DayTextStyle"
+                        android:text="Day 27" />
+                </com.google.android.material.card.MaterialCardView>
+
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/day28Card"
+                    style="@style/DayCardStyle"
+                    app:cardBackgroundColor="#F3E5F5">
+
+                    <TextView
+                        style="@style/DayTextStyle"
+                        android:text="Day 28" />
+                </com.google.android.material.card.MaterialCardView>
+            </GridLayout>
+
+            <!-- Last 2 Days -->
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="Final Days"
+                android:textSize="18sp"
+                android:textStyle="bold" />
+
+            <GridLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:columnCount="7"
+                android:rowCount="1">
+
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/day29Card"
+                    style="@style/DayCardStyle"
+                    app:cardBackgroundColor="#FFEBEE">
+
+                    <TextView
+                        style="@style/DayTextStyle"
+                        android:text="Day 29" />
+                </com.google.android.material.card.MaterialCardView>
+
+                <com.google.android.material.card.MaterialCardView
+                    android:id="@+id/day30Card"
+                    style="@style/DayCardStyle"
+                    app:cardBackgroundColor="#FFEBEE">
+
+                    <TextView
+                        style="@style/DayTextStyle"
+                        android:text="Day 30" />
+                </com.google.android.material.card.MaterialCardView>
+            </GridLayout>
+
+            <Button
+                android:id="@+id/saveWorkoutPlanButton"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:layout_marginBottom="24dp"
+                android:backgroundTint="@android:color/holo_green_dark"
+                android:text="Save Complete Workout Plan"
+                android:textColor="@android:color/white" />
+
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+
+    <com.google.android.material.progressindicator.CircularProgressIndicator
+        android:id="@+id/progressIndicator"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:indeterminate="true"
+        android:visibility="gone" />
+
+</androidx.coordinatorlayout.widget.CoordinatorLayout> 
